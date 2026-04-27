@@ -1,0 +1,20 @@
+# Xavfsizlik sozlamalari
+
+# uploads papkasini himoya qilish
+Options -Indexes
+Require all denied
+
+<FilesMatch "\.(jpg|jpeg|png|pdf|oga)$">
+    Require all granted
+</FilesMatch>
+
+# data papkasini to'liq yopish
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^.*$ - [F,L]
+</IfModule>
+
+# PHP fayllarini bevosita ochishni oldini olish
+<FilesMatch "\.json$">
+    Require all denied
+</FilesMatch>
