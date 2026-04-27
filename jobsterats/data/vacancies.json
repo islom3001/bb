@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "city": "Tashkent",
+    "branch": "KFC Yunusobod",
+    "title": {
+      "uz": "Xizmat ko'rsatish xodimi",
+      "ru": "Сотрудник службы обслуживания",
+      "en": "Service Staff"
+    },
+    "active": true
+  },
+  {
+    "id": 2,
+    "city": "Tashkent",
+    "branch": "KFC Chilonzor",
+    "title": {
+      "uz": "Oshxona xodimi",
+      "ru": "Сотрудник кухни",
+      "en": "Kitchen Staff"
+    },
+    "active": true
+  },
+  {
+    "id": 3,
+    "city": "Tashkent",
+    "branch": "KFC Mirzo Ulug'bek",
+    "title": {
+      "uz": "Kassir",
+      "ru": "Кассир",
+      "en": "Cashier"
+    },
+    "active": true
+  },
+  {
+    "id": 4,
+    "city": "Samarkand",
+    "branch": "KFC Registon",
+    "title": {
+      "uz": "Xizmat ko'rsatish xodimi",
+      "ru": "Сотрудник службы обслуживания",
+      "en": "Service Staff"
+    },
+    "active": true
+  },
+  {
+    "id": 5,
+    "city": "Namangan",
+    "branch": "KFC Markaziy",
+    "title": {
+      "uz": "Tozalovchi",
+      "ru": "Уборщик",
+      "en": "Cleaner"
+    },
+    "active": true
+  }
+]

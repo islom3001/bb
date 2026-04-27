@@ -1,0 +1,7 @@
+# Uploads papkasi xavfsizligi
+Options -Indexes
+Require all denied
+
+<FilesMatch "\.(jpg|jpeg|png|pdf|oga)$">
+    Require all granted
+</FilesMatch>
